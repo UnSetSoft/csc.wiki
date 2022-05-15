@@ -1,3 +1,1 @@
-Welcome to the KagariCSS wiki!
-
-> Some styles are not documented, they will be in due course.
+Wiki moved to [https://kagaricssdoc.netlify.app/docs/intro](https://kagaricssdoc.netlify.app/docs/intro)
