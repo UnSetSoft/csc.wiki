@@ -1,3 +1,5 @@
+# Introduction
+
 This is a styling framework based on the KagariSoft color palette. Also this Framework is based on Bootstrap.
 
 The updates will be published little by little and will not follow a specific order, so some styles will not be prioritized, for example: Styles for the mobile version, or very specific styles.
