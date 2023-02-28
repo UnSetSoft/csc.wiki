@@ -1,1 +1,0 @@
-Wiki moved to [https://kagaricssdoc.netlify.app/docs/intro](https://kagaricssdoc.netlify.app/docs/intro)
