@@ -11,5 +11,7 @@ This Framework plans to cover only the important and necessary tags, as well as 
 ## CDN 
 
 `<link href="https://cdn.jsdelivr.net/npm/@kagarisoft/csc/dist/css/common.min.css" rel="stylesheet">`
+
 or
+
 `<link href="https://cdn.jsdelivr.net/npm/@kagarisoft/csc@<version>/dist/css/common.min.css" rel="stylesheet">`
