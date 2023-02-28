@@ -15,3 +15,11 @@ This Framework plans to cover only the important and necessary tags, as well as 
 or
 
 `<link href="https://cdn.jsdelivr.net/npm/@kagarisoft/csc@<version>/dist/css/common.min.css" rel="stylesheet">`
+
+## NodeJS
+
+`npm install @kagarisoft/csc`
+
+`yarn add @kagarisoft/csc`
+
+> `const kagaristyle = require('@kagarisoft/csc')` or `import '@kagarisoft/csc'` will load all the styles.
