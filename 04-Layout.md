@@ -43,7 +43,7 @@ The expanded container occupies 100% of the width and has a padding of `15` pixe
    * `fl-jc-space_between`
    * `fl-jc-space_around`
    * `fl-jc-space_evenly`
-   * `fl-jc-space_between``
+   * `fl-jc-space_between`
    * `fl-ali-flex_start`
    * `fl-ali-flex_end`
    * `fl-ali-flex_center`
@@ -62,15 +62,19 @@ The expanded container occupies 100% of the width and has a padding of `15` pixe
 
 # Colors Global Style
 
-*`kg__color`
+* `kg__color`
+
     * `pl-colors`
+
           * `-primary`
           * `-secondary`
           * `-tertiary`
           * `-quaternary`
           * `-quinary`
           * `-dark`
+
     * `pl-bg`
+
           * `-primary`
           * `-secondary`
           * `-tertiary`
@@ -83,3 +87,5 @@ The expanded container occupies 100% of the width and has a padding of `15` pixe
      <span class="kg__color pl-colors">hello world</span>
      <span class="kg__color pl-colors-primary">hello world</span>
 </div>
+
+```
